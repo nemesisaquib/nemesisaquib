@@ -11,7 +11,7 @@
   <a href="mailto:nemesisgraphic19@gmail.com"><strong>Email</strong></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=nemesisaquib&label=Profile%20Views&color=667eea&style=flat-square" alt="profile views"/>
+<img src="https://komarev.com/ghpvc/?username=nemesisaquib&amp;label=Profile%20Views&amp;color=667eea&amp;style=flat-square" alt="profile views"/>
 
 </div>
 
@@ -91,11 +91,12 @@ I'm open to full-time, part-time, and freelance opportunities.
 ---
 
 <div align="center">
-<!-- GitHub Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=nemesisaquib&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&cache_seconds=86400" alt="GitHub Stats" width="48%"/>
-<!-- GitHub Streak - Alternative reliable URL -->
-<img src="https://streak-stats.demolab.com?user=nemesisaquib&theme=tokyonight&hide_border=true&background=0D1117&stroke=667eea&ring=764ba2&fire=FF6B6B&currStreakLabel=667eea&cache_seconds=86400" alt="GitHub Streak" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=nemesisaquib&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=667eea&amp;icon_color=764ba2&amp;text_color=c9d1d9" alt="GitHub Stats" width="48%" />
+<img src="https://streak-stats.demolab.com/?user=nemesisaquib&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;stroke=667eea&amp;ring=764ba2&amp;fire=FF6B6B&amp;currStreakLabel=667eea" alt="GitHub Streak" width="48%" />
+
 <br/><br/>
-<!-- Top Languages -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nemesisaquib&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&text_color=c9d1d9&cache_seconds=86400" alt="Top Languages" width="40%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nemesisaquib&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=667eea&amp;text_color=c9d1d9" alt="Top Languages" width="40%" />
+
 </div>
