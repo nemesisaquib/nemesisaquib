@@ -90,16 +90,13 @@ I'm open to full-time, part-time, and freelance opportunities.
 
 ---
 
-<h3 align="left">📊 GitHub Stats</h3>
-
+GitHub Stats
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nemesisaquib&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&text_color=c9d1d9&cache_seconds=1800&_=20260729" alt="Top Languages" />
 </p>
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nemesisaquib&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&cache_seconds=1800&_=20260729" alt="GitHub Stats" />
 </p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=nemesisaquib&theme=tokyonight&hide_border=true&background=0D1117&stroke=667eea&ring=764ba2&fire=FF6B6B&currStreakLabel=667eea&_=20260729" alt="GitHub Streak" />
 </p>
