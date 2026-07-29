@@ -91,12 +91,11 @@ I'm open to full-time, part-time, and freelance opportunities.
 ---
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=nemesisaquib&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9" alt="GitHub Stats" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nemesisaquib&theme=tokyonight&hide_border=true&background=0D1117&stroke=667eea&ring=764ba2&fire=FF6B6B&currStreakLabel=667eea" alt="GitHub Streak" width="48%"/>
-
+<!-- GitHub Stats -->
+<img src="https://github-readme-stats.vercel.app/api?username=nemesisaquib&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&cache_seconds=86400" alt="GitHub Stats" width="48%"/>
+<!-- GitHub Streak - Alternative reliable URL -->
+<img src="https://streak-stats.demolab.com?user=nemesisaquib&theme=tokyonight&hide_border=true&background=0D1117&stroke=667eea&ring=764ba2&fire=FF6B6B&currStreakLabel=667eea&cache_seconds=86400" alt="GitHub Streak" width="48%"/>
 <br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nemesisaquib&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&text_color=c9d1d9" alt="Top Languages" width="40%"/>
-
+<!-- Top Languages -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nemesisaquib&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&text_color=c9d1d9&cache_seconds=86400" alt="Top Languages" width="40%"/>
 </div>
