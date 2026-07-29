@@ -1,51 +1,101 @@
-<h1 align="center">Hi 👋, I'm Mohd Aquib Bin Javed </h1>
-<h3 align="center">A passionate UI designer from India</h3>
+<div align="center">
+<!-- Animated Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Mohd%20Aquib%20Javed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=UI%2FUX%20Designer%20%7C%20WordPress%20Developer%20%7C%20Design%20Systems&descAlignY=55&descSize=18"/>
+<!-- Badges Row -->
+https://aquibdesigner.framer.website/
+https://linkedin.com/in/nemesis-aquib
+https://www.behance.net/aquibjaved
+mailto:nemesisgraphic19@gmail.com
+<!-- Profile Views Counter -->
+<img src="https://komarev.com/ghpvc/?username=nemesisaquib&label=Profile%20Views&color=667eea&style=flat-square" alt="profile views"/>
+</div>
+🎯 About Me
+UI/UX Designer & WordPress Developer with 3+ years of hands-on experience designing and shipping digital products that actually convert.
+I don't just design in Figma and hand off files — I stay until the product is live, optimized, and performing. From wireframes to production-ready WordPress builds, I own the full cycle.
+🔭 Currently working at Branding 360Neo | Previously at DBUZZZ IT
+🌍 Based in Lucknow, India | Open to Remote & Hybrid roles globally
+🎓 Graphic Plus + Web Plus — Reliance Education (VFX & Animation Academy)
+🎓 Bachelor of Arts (B.A.) — Dr. Rammanohar Lohia Avadh University
+⚡ Fun fact: I enjoy playing God of War & PC gaming in my downtime
+📊 Impact I've Delivered
+<div align="center">
+Table
+Metric	Result	Context
+🚀 User Retention	+25%	Led UI/UX for 10+ projects at Branding 360Neo
+⚡ Site Speed	-40% load time	Optimized WordPress performance at DBUZZZ IT
+📈 Organic Traffic	+15%	SEO & UX improvements across client sites
+🎨 Projects Shipped	15+	End-to-end design + development
+</div>
+🛠️ Tech Stack
+Design & Prototyping
+ Figma 
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nemesisaquib&label=Profile%20views&color=0e75b6&style=flat" alt="nemesisaquib" /> </p>
+ Adobe XD 
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nemesisaquib" alt="nemesisaquib" /></a> </p>
+ Framer 
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+ Webflow 
 
-- 🔭 Currently working at Branding 360 | **2.2+ years of experience in UI/ Web Designer**.
+ Adobe Illustrator 
 
-- 🌱 🎨 UI/UX Design | 🌍 Webflow & WordPress | 📱 Responsive Design 🛠️ HTML, CSS, Bootstrap | ✏️ Figma, Adobe XD
+ Adobe Photoshop 
+Development
+ HTML5 
 
-- 👯 Open to collaborations on **Exciting Projects**!
+ CSS3 
 
-- 🤝 Looking to improve my Webflow & UX skills.
+ Bootstrap 
 
-- 👨‍💻 All of my projects are available at **[https://linktr.ee/aquibjaved.1989](https://linktr.ee/aquibjaved.1989) [https://aquibdesigner.site](https://aquibdesigner.site)**
+ JavaScript 
 
-- 💬 Let’s connect! Always eager to learn and grow in the design community.
+ WordPress 
 
-- 📫<strong>Email me:</strong> <a href="mailto:nemesisgraphic19@gmail.com">**nemesisgraphic19@gmail.com**</a>
+ Elementor 
 
-- ⚡ Fun fact **I enjoy playing "PC" game LIKE <GOD OF WAR>**
+ WooCommerce 
+Motion & Analytics
+ GSAP 
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/nemesisaquib" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="nemesisaquib" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/nemesis-aquib" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nemesis-aquib-65a31ba3" height="30" width="40" /></a>
-<a href="https://www.behance.net/aquibjaved" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="aquibjaved" height="30" width="40" /></a>
-</p>
+ LottieFiles 
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-  <img src="https://www.svgrepo.com/show/305664/adobe-xd.svg" alt="xd" width="40" height="40"/>
-    <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-plain.svg" alt="photoshop" width="40" height="40"/>
- 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-original.svg" alt="wordpress" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/webflow/webflow-icon.svg" alt="webflow" width="40" height="40"/>
+ Google Analytics 
 
-  <img src="https://cdn-icons-png.flaticon.com/512/10797/10797888.png" alt="AI tools" width="40" height="40"/> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nemesisaquib&show_icons=true&locale=en&layout=compact" alt="nemesisaquib" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nemesisaquib&show_icons=true&locale=en" alt="nemesisaquib" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nemesisaquib&" alt="nemesisaquib" /></p>
+ Yoast SEO 
+🏆 Featured Projects
+<div align="center">
+Table
+Project	Type	Impact
+🏥 Hospital Management System	Web App (Dashboard)	Appointment booking, patient records, admin panels
+📚 Education Mobile App	Mobile UI/UX	Course tracking, quizzes, progress flows
+🛒 E-Commerce Platforms	WordPress + WooCommerce	Multiple client stores with custom themes
+🏢 Corporate Websites	WordPress + Elementor	10+ high-impact brand sites
+</div>
+💼 Work Experience
+UI/UX Designer @ Branding 360Neo (Feb 2023 – Mar 2025)
+Spearheaded UI/UX for 10+ high-impact projects
+Created wireframes, prototypes, and high-fidelity mockups in Figma & Adobe XD
+Collaborated with developers to ensure design feasibility and accurate implementation
+Result: 25% increase in user retention
+UI/UX Designer / WordPress Developer @ DBUZZZ IT (Jul 2023 – Jul 2025)
+Designed user-friendly website interfaces and responsive WordPress sites with custom themes
+Optimized site speed, reducing load times by 40%
+Improved SEO rankings, resulting in 15% increase in organic traffic
+Collaborated with developers and marketers to launch projects on time
+📬 Let's Connect
+<div align="center">
+I'm always open to exciting projects, collaborations, and new opportunities.
+https://aquibdesigner.framer.website/
+mailto:nemesisgraphic19@gmail.com
+Phone: +91 90445 42535
+Location: Lucknow, India (Open to Remote)
+</div>
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=nemesisaquib&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9" alt="GitHub Stats" width="48%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nemesisaquib&theme=tokyonight&hide_border=true&background=0D1117&stroke=667eea&ring=764ba2&fire=FF6B6B&currStreakLabel=667eea" alt="GitHub Streak" width="48%"/>
+<br/><br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nemesisaquib&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&text_color=c9d1d9" alt="Top Languages" width="40%"/>
+<br/><br/>
+<img src="https://github-profile-trophy.vercel.app/?username=nemesisaquib&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=15" alt="GitHub Trophies"/>
+<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=100&section=footer"/>
+</div>
