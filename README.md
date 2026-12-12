@@ -2,7 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=ECEBF3&height=190&section=header&text=Mohd%20Aquib%20Javed&fontSize=52&fontColor=1B1840&fontAlignY=40&desc=UI%2FUX%20Designer%20%7C%20WordPress%20Developer%20%7C%20Design%20Systems&descSize=18&descAlignY=62&descColor=5B4BFF" alt="Mohd Aquib Javed" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B4BFF,100:00D2FF&height=200&section=header&text=Your%20Name&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=UI%2FUX%20Designer%20%C2%B7%20Frontend%20Engineer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
+<text x="450" y="34" text-anchor="middle" dominant-baseline="middle"
+      font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif"
+      font-size="20" font-weight="600" letter-spacing="0.5"
+      fill="#A8A6C9">UI/UX Designer · Frontend Engineer · Design Systems</text>
 
 <br/>
 
