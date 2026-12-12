@@ -1,102 +1,121 @@
 <div align="center">
 
-<!-- Clean Professional Header -->
-<h1>Mohd Aquib Javed</h1>
-<h3>UI/UX Designer · WordPress Developer · Design Systems Specialist</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ECEBF3&height=190&section=header&text=Mohd%20Aquib%20Javed&fontSize=52&fontColor=1B1840&fontAlignY=40&desc=UI%2FUX%20Designer%20%7C%20WordPress%20Developer%20%7C%20Design%20Systems&descSize=18&descAlignY=62&descColor=5B4BFF" alt="Mohd Aquib Javed" width="100%"/>
 
-<p>
-  <a href="https://aquibdesigner.framer.website/" target="_blank"><strong>Portfolio</strong></a> ·
-  <a href="https://linkedin.com/in/nemesis-aquib" target="_blank"><strong>LinkedIn</strong></a> ·
-  <a href="https://www.behance.net/aquibjaved" target="_blank"><strong>Behance</strong></a> ·
-  <a href="mailto:nemesisgraphic19@gmail.com"><strong>Email</strong></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=24&duration=3200&pause=900&color=5B4BFF&center=true&vCenter=true&width=720&height=50&lines=UI%2FUX+designer+who+also+ships+the+code;Design+systems+that+scale;WordPress+sites+that+load+40%25+faster;Open+to+work%3A+remote+and+hybrid" alt="UI/UX designer who also ships the code"/>
 
-<img src="https://komarev.com/ghpvc/?username=nemesisaquib&amp;label=Profile%20Views&amp;color=667eea&amp;style=flat-square" alt="profile views"/>
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-1B1840?style=for-the-badge&logo=framer&logoColor=white)](https://aquibdesigner.framer.website/)
+[![Behance](https://img.shields.io/badge/Behance-5B4BFF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/aquibjaved)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1B1840?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nemesis-aquib)
+[![Email](https://img.shields.io/badge/Email-FF5C39?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nemesisgraphic19@gmail.com)
 
 </div>
 
----
+<br/>
 
 ## About
 
-UI/UX Designer and WordPress Developer with **3+ years** of experience designing and shipping digital products. I specialize in building responsive interfaces, scalable design systems, and performance-driven WordPress experiences.
+I'm a UI/UX designer with 3+ years of experience who also builds what he designs. I take a product from wireframe to a fast, responsive, live WordPress site, and I keep the design system consistent along the way.
 
-- **Current:** UI/UX Designer at Branding 360Neo
-- **Previous:** UI/UX Designer & WordPress Developer at DBUZZZ IT
-- **Education:** Graphic Plus + Web Plus — Reliance Education (VFX & Animation Academy), Lucknow
-- **Location:** Lucknow, India · Open to Remote & Hybrid roles
-- **Contact:** nemesisgraphic19@gmail.com · +91 90445 42535
+Right now I design at **Branding 360Neo**. Before that I designed and developed at **DBUZZZ IT**. I studied Graphic Plus and Web Plus at Reliance Education (VFX & Animation Academy), Lucknow.
 
----
+Based in Lucknow, India. Open to remote and hybrid roles: full-time, part-time or freelance.
+
+<br/>
 
 ## Impact
 
-| Metric | Result |
-|--------|--------|
-| User Retention | **+25%** across 10+ projects at Branding 360Neo |
-| Site Load Time | **-40%** through WordPress optimization at DBUZZZ IT |
-| Organic Traffic | **+15%** via SEO & UX improvements |
-| Projects Delivered | **15+** end-to-end design + development |
+<div align="center">
 
----
+![User retention](https://img.shields.io/badge/User%20retention-%2B25%25-5B4BFF?style=for-the-badge&labelColor=1B1840)
+![Load time](https://img.shields.io/badge/Load%20time-%E2%88%9240%25-5B4BFF?style=for-the-badge&labelColor=1B1840)
+![Organic traffic](https://img.shields.io/badge/Organic%20traffic-%2B15%25-5B4BFF?style=for-the-badge&labelColor=1B1840)
+![Projects shipped](https://img.shields.io/badge/Projects%20shipped-15%2B-FF5C39?style=for-the-badge&labelColor=1B1840)
 
-## Skills
+</div>
 
-**Design & Prototyping:** Figma · Adobe XD · Framer · Webflow · Adobe Illustrator · Adobe Photoshop
+<br/>
 
-**Development:** HTML5 · CSS3 · Bootstrap · JavaScript · WordPress · Elementor · WooCommerce · ACF
+## Toolkit
 
-**Motion & Analytics:** GSAP · LottieFiles · Google Analytics · Yoast SEO · Rank Math
+<div align="center">
 
-**UX Methods:** Responsive Design · User Research · Prototyping · Wireframing · Design Systems · Usability Testing · User Flows · A/B Testing · Accessibility (WCAG)
+<img src="https://skillicons.dev/icons?i=figma,xd,ai,ps,wordpress,html,css,js,bootstrap&perline=9&theme=light" alt="Figma, Adobe XD, Illustrator, Photoshop, WordPress, HTML, CSS, JavaScript, Bootstrap"/>
 
----
+</div>
 
-## Featured Work
+<br/>
 
-| Project | Type | Description |
-|---------|------|-------------|
-| Hospital Management System | Web App Dashboard | Appointment booking, patient records, admin panels |
-| Education Mobile App | Mobile UI/UX | Course tracking, quizzes, progress flows |
-| E-Commerce Platforms | WordPress + WooCommerce | Custom themes for multiple client stores |
-| Corporate Websites | WordPress + Elementor | 10+ high-impact brand sites |
+Everything else, organized the way I work, like layers in a design file:
 
----
+```text
+v Layers
+  v Design and prototyping
+      Figma, Adobe XD, Framer, Webflow, Illustrator, Photoshop
+  v Development
+      HTML5, CSS3, Bootstrap, JavaScript, WordPress,
+      Elementor, WooCommerce, ACF
+  v Motion and analytics
+      GSAP, LottieFiles, Google Analytics, Yoast SEO, Rank Math
+  v UX methods
+      Responsive design, User research, Prototyping, Wireframing,
+      Design systems, Usability testing, User flows, A/B testing,
+      Accessibility (WCAG)
+```
+
+<br/>
+
+## Featured work
+
+| Project | Type | What I designed |
+|---|---|---|
+| **Hospital Management System** | Web app dashboard | Appointment booking, patient records, admin panels |
+| **Education Mobile App** | Mobile UI/UX | Course tracking, quizzes, progress flows |
+| **E-commerce platforms** | WordPress + WooCommerce | Custom themes for multiple client stores |
+| **Corporate websites** | WordPress + Elementor | 10+ brand sites |
+
+<br/>
 
 ## Experience
 
-**UI/UX Designer** — Branding 360Neo *(Feb 2023 – Mar 2025)*
-- Led UI/UX for 10+ high-impact projects
-- Created wireframes, prototypes, and high-fidelity mockups in Figma & Adobe XD
-- Collaborated with developers to ensure pixel-perfect implementation
-- Result: **25% increase in user retention**
+**UI/UX Designer, Branding 360Neo** (Feb 2023 – Mar 2025)
+- Led UI/UX for 10+ high-impact projects.
+- Built wireframes, prototypes and high-fidelity mockups in Figma and Adobe XD.
+- Worked with developers to get pixel-perfect builds.
+- Result: **25% higher user retention.**
 
-**UI/UX Designer / WordPress Developer** — DBUZZZ IT *(Jul 2023 – Jul 2025)*
-- Designed responsive WordPress sites with custom themes
-- Optimized site speed and Core Web Vitals
-- Improved SEO rankings and organic traffic
-- Result: **40% faster load times, 15% organic growth**
+**UI/UX Designer and WordPress Developer, DBUZZZ IT** (Jul 2023 – Jul 2025)
+- Designed responsive WordPress sites with custom themes.
+- Tuned site speed and Core Web Vitals.
+- Improved SEO rankings and organic traffic.
+- Result: **40% faster load times, 15% organic growth.**
 
----
+<br/>
 
-## Let's Work Together
+## Let's work together
 
-I'm open to full-time, part-time, and freelance opportunities.
+Have a product that needs to feel better and load faster? Send a message.
 
-- **Portfolio:** https://aquibdesigner.framer.website/
-- **LinkedIn:** https://linkedin.com/in/nemesis-aquib
-- **Email:** nemesisgraphic19@gmail.com
-- **Phone:** +91 90445 42535
+- Email: nemesisgraphic19@gmail.com
+- Phone: +91 90445 42535
+- Portfolio: https://aquibdesigner.framer.website/
 
----
+<br/>
 
-GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nemesisaquib&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&text_color=c9d1d9&cache_seconds=1800&_=20260729" alt="Top Languages" />
+<details>
+<summary>GitHub activity</summary>
+<br/>
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nemesisaquib&show_icons=true&hide_border=true&bg_color=ECEBF3&title_color=1B1840&text_color=1B1840&icon_color=5B4BFF" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nemesisaquib&layout=compact&hide_border=true&bg_color=ECEBF3&title_color=1B1840&text_color=1B1840" alt="Top languages"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nemesisaquib&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&cache_seconds=1800&_=20260729" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=nemesisaquib&hide_border=true&background=ECEBF3&stroke=D9D6EA&ring=5B4BFF&fire=FF5C39&currStreakLabel=5B4BFF&sideLabels=1B1840&currStreakNum=1B1840&sideNums=1B1840&dates=6B6890" alt="GitHub streak"/>
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nemesisaquib&theme=tokyonight&hide_border=true&background=0D1117&stroke=667eea&ring=764ba2&fire=FF6B6B&currStreakLabel=667eea&_=20260729" alt="GitHub Streak" />
-</p>
+</details>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ECEBF3&height=90&section=footer" width="100%" alt=""/>
+</div>
