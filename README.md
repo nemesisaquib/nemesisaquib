@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=ECEBF3&height=190&section=header&text=Mohd%20Aquib%20Javed&fontSize=52&fontColor=1B1840&fontAlignY=40&desc=UI%2FUX%20Designer%20%7C%20WordPress%20Developer%20%7C%20Design%20Systems&descSize=18&descAlignY=62&descColor=5B4BFF" alt="Mohd Aquib Javed" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=24&duration=3200&pause=900&color=5B4BFF&center=true&vCenter=true&width=720&height=50&lines=UI%2FUX+designer+who+also+ships+the+code;Design+systems+that+scale;WordPress+sites+that+load+40%25+faster;Open+to+work%3A+remote+and+hybrid" alt="UI/UX designer who also ships the code"/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=1&pause=1&color=5B4BFF&center=true&vCenter=true&width=720&height=50&lines=UI%2FUX+designer+who+also+ships+the+code" />
 
 <br/>
 
