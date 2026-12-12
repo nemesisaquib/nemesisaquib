@@ -5,7 +5,7 @@
 <text x="450" y="34" text-anchor="middle" dominant-baseline="middle"
       font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif"
       font-size="20" font-weight="600" letter-spacing="0.5"
-      fill="#A8A6C9">UI/UX Designer · Frontend Engineer · Design Systems</text>
+      fill="#A8A6C9">UI/UX designer who ships the code</text>
 
 <br/>
 
