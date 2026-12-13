@@ -22,9 +22,10 @@
 
 I'm a UI/UX designer with 3+ years of experience who also builds what he designs. I take a product from wireframe to a fast, responsive, live WordPress site, and I keep the design system consistent along the way.
 
-Right now I design at **Branding 360Neo**. Before that I designed and developed at **DBUZZZ IT**. I studied Graphic Plus and Web Plus at Reliance Education (VFX & Animation Academy), Lucknow.
+Right now I design at **Hexawarre Software**. Before that I designed and developed at **DBUZZZ IT** and **Branding 360Neo**. I studied Graphic Plus and Web Plus at Reliance Education (VFX & Animation Academy), Lucknow.
 
 Based in Lucknow, India. Open to remote and hybrid roles: full-time, part-time or freelance.
+
 
 <br/>
 
