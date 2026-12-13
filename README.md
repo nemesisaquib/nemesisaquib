@@ -86,12 +86,11 @@ v Layers
 Have a product that needs to feel better and load faster? Send a message.
 
 - Email: nemesisgraphic19@gmail.com
-- Phone: +91 90445 42535
 - Portfolio: https://aquibdesigner.framer.website/
 
 <br/>
 
-<details>
+<details open>
 <summary>GitHub activity</summary>
 <br/>
 <p align="center">
