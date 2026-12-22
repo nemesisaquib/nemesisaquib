@@ -9,7 +9,7 @@ Based in Lucknow, India · Open to remote & hybrid roles (full-time, part-time, 
 
 ### About
 
-UI/UX designer with 3+ years of experience who also builds what he designs — taking products from early wireframes and component systems through to fast, responsive live sites.
+UI/UX designer with 3+ years of experience who also builds what he designs taking products from early wireframes and component systems through to fast, responsive live sites.
 
 Currently designing at **Hexawarre Software**, after previous design and development roles at **DBUZZZ IT** and **Branding 360Neo**. Studied Graphic Plus and Web Plus at Reliance Education (VFX & Animation Academy), Lucknow.
 
@@ -45,11 +45,11 @@ Currently designing at **Hexawarre Software**, after previous design and develop
 
 ### Toolkit & Methods
 
-- **Design & Prototyping:** Figma, Adobe XD, Framer, Webflow, Illustrator, Photoshop
-- **Front-End & CMS:** HTML5, CSS3, JavaScript, Bootstrap, WordPress, Elementor, WooCommerce, ACF
-- **Motion & SEO:** GSAP, LottieFiles, Google Analytics, Yoast SEO, Rank Math
-- **UX Practice:** Design systems, Wireframing, User flows, Usability testing, A/B testing, Responsive UI, WCAG accessibility
-
+- **Design & Prototyping:** Figma, Adobe XD, Framer, Webflow, Illustrator, Photoshop, Relume, Uizard
+- **Front-End & CMS:** HTML5, CSS3, JavaScript, Bootstrap, React, Next.js, WordPress, Elementor, WooCommerce, Shopify, ACF
+- **Motion & SEO:** GSAP, LottieFiles, Three.js, Google Analytics, Yoast SEO
+- **AI & Automation:** Claude, n8n, AI-assisted design and code workflows
+- **UX Practice:** Design systems, User research, Wireframing, Prototyping, User flows, Usability testing, A/B testing, Responsive design
 ---
 
 ### Contact
